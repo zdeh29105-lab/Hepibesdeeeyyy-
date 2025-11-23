@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday!</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            background: linear-gradient(to bottom, #ff9a9e, #fecfef);
+            color: #333;
+            text-align: center;
+            margin: 0;
+            padding: 20px;
+            overflow-x: hidden;
+        }
+        h1 {
+            font-size: 3em;
+            color: #ff6b6b;
+            animation: bounce 2s infinite;
+        }
+        @keyframes bounce {
+            0%, 20%, 50%, 80%, 100% { transform: translateY(0); }
+            40% { transform: translateY(-10px); }
+            60% { transform: translateY(-5px); }
+        }
+        .message {
+            font-size: 1.5em;
+            margin: 20px auto;
+            max-width: 600px;
+            opacity: 0;
+            animation: fadeIn 3s ease-in-out 2s forwards;
+        }
+        @keyframes fadeIn {
+            to { opacity: 1; }
+        }
+        .heart {
+            font-size: 4em;
+            color: #e74c3c;
+            animation: pulse 1s infinite;
+        }
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.1); }
+            100% { transform: scale(1); }
+        }
+        button {
+            background: #ff6b6b;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            font-size: 1.2em;
+            cursor: pointer;
+            border-radius: 5px;
+            margin-top: 20px;
+        }
+        button:hover {
+            background: #e74c3c;
+        }
+        .hidden {
+            display: none;
+        }
+        .confetti {
+            position: absolute;
+            width: 10px;
+            height: 10px;
+            background: #ffd700;
+            animation: fall 3s linear infinite;
+        }
+        @keyframes fall {
+            to { transform: translateY(100vh); }
+        }
+    </style>
+</head>
+<body>
+    <h1>Happy Birthday, [Nur Khumairoh Sabillah Yassarah]! 🎉</h1>
+    <div class="heart">❤️</div>
+    <div class="message">
+        <p>Selamat ulang tahun, sayangku.
+Di hari spesialmu ini, ada begitu banyak hal yang ingin aku ucapkan, tapi yang paling penting adalah: terima kasih. Terima kasih sudah hadir di hidupku, menjadi seseorang yang membuat hari-hariku terasa lebih ringan, lebih berwarna, dan lebih berarti. Aku bersyukur setiap hari karena Tuhan mempertemukanku dengan seseorang sebaik, setulus, dan sehangat dirimu.
+
+Aku tahu, kita tidak selalu melalui hari-hari yang mudah. Ada kalanya kita bertengkar, salah paham, atau sama-sama lelah. Tapi justru lewat semua itu, aku semakin yakin satu hal: aku ingin tetap bertahan denganmu, terus tumbuh denganmu, dan terus mencintaimu seperti hari pertama aku jatuh cinta. Kamu membuatku ingin menjadi versi terbaik diriku sendiri, dan itu adalah hadiah terindah yang pernah aku dapatkan.
+
+Di ulang tahunmu ini, aku nggak cuma mendoakan hal-hal baik untukmu, tapi aku juga ingin menjadi bagian dari semua kebahagiaan yang akan kamu temui. Semoga langkahmu selalu dimudahkan, semoga mimpimu semakin dekat digapai, dan semoga apa pun yang kamu cita-citakan bisa terwujud satu per satu. Kamu pantas mendapatkan semuanya sampai kamu bahagia, tenang, sukses, dan cinta yang tulus.
+
+Aku sayang sama kamu, lebih dari yang bisa aku jelaskan dengan kata-kata. Terima kasih sudah memilihku, menerima kekuranganku, dan tetap berada di sampingku sampai hari ini. Semoga hari ini membawa banyak tawa, banyak doa baik, dan banyak kejutan indah untukmu.
+
+Selamat ulang tahun, cintaku sayangkuuu.
+Aku selalu ada di sini, untukmu. 💖🎂✨ </p>
+        <p>Love you endlessly! 💕</p>
+    </div>
+    <button onclick="showSurprise()">Click for a Surprise!</button>
+    <div id="surprise" class="hidden">
+        <p>🎂 Here's a virtual cake for you! Imagine it with your favorite flavor. 🎂</p>
+        <p>Fun fact: You're as sweet as candy and twice as fun!</p>
+    </div>
+
+    <script>
+        function showSurprise() {
+            document.getElementById('surprise').classList.remove('hidden');
+            // Add confetti effect
+            for (let i = 0; i < 50; i++) {
+                let confetti = document.createElement('div');
+                confetti.className = 'confetti';
+                confetti.style.left = Math.random() * 100 + 'vw';
+                confetti.style.animationDelay = Math.random() * 3 + 's';
+                document.body.appendChild(confetti);
+                setTimeout(() => confetti.remove(), 3000);
+            }
+        }
+    <a href="Hbd.html">Teks Link</a>
+    </script>
+</body>
+</html>
+
